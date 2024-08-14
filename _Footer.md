@@ -1,0 +1,1 @@
+Essa página wiki tem como objetivo armazenar as anotações importantes referente as aulas do curso de Java. Portanto, nesses artigos wiki poderão haver exemplos e exercícios voltados para parte teórica de java.
